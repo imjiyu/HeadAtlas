@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 30,
+  "batch_size": 32,
+  "rank_prompt_path": "science/unit.jsonl",
+  "eval_prompt_path": "science/unit.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "science",
+    "source": "unit"
+  },
+  "eval_bucket": {
+    "category": "science",
+    "source": "unit"
+  },
+  "heads_file": "analysis/random/random30_seed3.csv",
+  "output_dir": "analysis/cumulative_ablation_random_seed3/science/unit"
+}

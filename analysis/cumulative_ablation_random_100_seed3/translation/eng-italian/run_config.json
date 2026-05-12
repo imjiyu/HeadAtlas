@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 100,
+  "batch_size": 32,
+  "rank_prompt_path": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/datasets/translation/eng-italian.jsonl",
+  "eval_prompt_path": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/datasets/translation/eng-italian.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "translation",
+    "source": "eng-italian"
+  },
+  "eval_bucket": {
+    "category": "translation",
+    "source": "eng-italian"
+  },
+  "heads_file": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/analysis/random/random100_seed3.csv",
+  "output_dir": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/analysis/cumulative_ablation_random_100_seed3/translation/eng-italian"
+}

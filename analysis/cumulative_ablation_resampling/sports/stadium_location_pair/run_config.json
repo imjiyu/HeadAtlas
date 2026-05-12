@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 30,
+  "batch_size": 32,
+  "rank_prompt_path": "sports/stadium_location_pair.jsonl",
+  "eval_prompt_path": "sports/stadium_location_pair.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "sports",
+    "source": "stadium_location_pair"
+  },
+  "eval_bucket": {
+    "category": "sports",
+    "source": "stadium_location_pair"
+  },
+  "heads_file": "analysis/resampling_top-30/sports/stadium_location_pair/top30_heads.csv",
+  "output_dir": "analysis/cumulative_ablation_resampling/sports/stadium_location_pair"
+}

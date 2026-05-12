@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 30,
+  "batch_size": 32,
+  "rank_prompt_path": "lexical_relations/opposite_gender.jsonl",
+  "eval_prompt_path": "lexical_relations/opposite_gender.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "lexical_relations",
+    "source": "opposite_gender"
+  },
+  "eval_bucket": {
+    "category": "lexical_relations",
+    "source": "opposite_gender"
+  },
+  "heads_file": "analysis/random/random30_seed2.csv",
+  "output_dir": "analysis/cumulative_ablation_random_seed2/lexical_relations/opposite_gender"
+}

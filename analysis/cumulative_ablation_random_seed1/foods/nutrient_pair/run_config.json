@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 30,
+  "batch_size": 32,
+  "rank_prompt_path": "foods/nutrient_pair.jsonl",
+  "eval_prompt_path": "foods/nutrient_pair.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "foods",
+    "source": "nutrient_pair"
+  },
+  "eval_bucket": {
+    "category": "foods",
+    "source": "nutrient_pair"
+  },
+  "heads_file": "analysis/random/random30_seed1.csv",
+  "output_dir": "analysis/cumulative_ablation_random_seed1/foods/nutrient_pair"
+}

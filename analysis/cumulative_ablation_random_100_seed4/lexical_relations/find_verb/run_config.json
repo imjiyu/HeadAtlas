@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 100,
+  "batch_size": 32,
+  "rank_prompt_path": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/datasets/lexical_relations/find_verb.jsonl",
+  "eval_prompt_path": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/datasets/lexical_relations/find_verb.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "lexical_relations",
+    "source": "find_verb"
+  },
+  "eval_bucket": {
+    "category": "lexical_relations",
+    "source": "find_verb"
+  },
+  "heads_file": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/analysis/random/random100_seed4.csv",
+  "output_dir": "/home/imjiyu/workspace/headatlas_v2/Attention-Head-MI-Comparison/analysis/cumulative_ablation_random_100_seed4/lexical_relations/find_verb"
+}

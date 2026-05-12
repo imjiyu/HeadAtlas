@@ -1,0 +1,19 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "rank_method": "zero_ablation",
+  "top_k": 30,
+  "batch_size": 32,
+  "rank_prompt_path": "mathematics/arithmetic+geometric_progression.jsonl",
+  "eval_prompt_path": "mathematics/arithmetic+geometric_progression.jsonl",
+  "same_dataset_flow": true,
+  "rank_bucket": {
+    "category": "mathematics",
+    "source": "arithmetic+geometric_progression"
+  },
+  "eval_bucket": {
+    "category": "mathematics",
+    "source": "arithmetic+geometric_progression"
+  },
+  "heads_file": "analysis/random/random30_seed1.csv",
+  "output_dir": "analysis/cumulative_ablation_random_seed1/mathematics/arithmetic+geometric_progression"
+}
